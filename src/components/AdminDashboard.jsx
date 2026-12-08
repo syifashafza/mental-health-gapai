@@ -130,7 +130,7 @@ export default function AdminDashboard({ submissions, onClearAll }) {
           <strong className="stat-value">{averageScore} / 60</strong>
         </div>
         <div className="card stat-card">
-          <span className="stat-label">Sangat Optimal / Siap Live</span>
+          <span className="stat-label">Sangat Optimal</span>
           <strong className="stat-value">{optimalCount} Peserta</strong>
         </div>
       </div>
